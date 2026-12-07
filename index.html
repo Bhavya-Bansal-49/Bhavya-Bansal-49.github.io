@@ -16,16 +16,15 @@
 <meta property="og:image" content="https://bhavya-bansal-49.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Bhavya Bansal, Senior Product Manager for AI, with a photo at the Grand Canyon">
+<meta property="og:image:alt" content="Bhavya Bansal, Senior Product Manager for AI: AI that knows when to hand off">
 <meta property="profile:first_name" content="Bhavya">
 <meta property="profile:last_name" content="Bansal">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#2238E8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/gloock-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -76,47 +75,42 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
+<header class="field">
   <div class="wrap">
-    <a class="brand" href="./">Bhavya Bansal</a>
-    <nav class="nav" aria-label="Site">
-      <a href="#work">Work</a>
-      <a href="#writing">Writing</a>
-      <a href="about.html">About</a>
-      <a href="changelog.html">Changelog</a>
-    </nav>
-    <a class="header-cta" href="https://calendly.com/bhavyabansalai/30min">Book a call</a>
+    <div class="top">
+      <a class="brand" href="./">Bhavya Bansal</a>
+      <nav class="nav" aria-label="Site">
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+        <a href="about.html">About</a>
+        <a href="changelog.html">Changelog</a>
+      </nav>
+      <a class="header-cta" href="https://calendly.com/bhavyabansalai/30min">Book a call</a>
+    </div>
+    <div class="hero">
+      <h1 class="thesis">AI that knows when to hand off.</h1>
+      <div class="hero-row">
+        <p class="intro"><b>Bhavya Bansal, senior product manager.</b> I build RAG assistants, eval-gated agents, ranking, and fraud models for regulated consumer marketplaces, and I decide when the model should answer and when a person should. Available now, Austin or remote.</p>
+        <div class="actions">
+          <a class="btn-light" href="https://calendly.com/bhavyabansalai/30min">Book a 30-minute call</a>
+          <a class="btn-line" href="Bhavya-Bansal-Resume.pdf" download="Bhavya-Bansal-Resume.pdf">Resume <span class="visually-hidden">(PDF, one page)</span></a>
+        </div>
+      </div>
+      <div class="copy-line">
+        <button class="text-action" id="copy-summary" type="button">Copy a summary to forward</button>
+        <a class="text-action" href="#writing">Read my writing</a>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <div class="copy-fallback" id="copy-fallback" hidden>
+        <label class="visually-hidden" for="summary-text">Summary to copy</label>
+        <textarea id="summary-text" readonly></textarea>
+      </div>
+    </div>
   </div>
 </header>
 
 <main id="main">
   <div class="wrap">
-    <div class="hero">
-      <div>
-        <h1 class="name">Bhavya Bansal</h1>
-        <p class="intro">I am a senior product manager who builds AI for regulated consumer marketplaces, and I spend most of my time on one question: when should the model answer, and when should a person?</p>
-        <p class="intro quiet">Before product I was a control engineer and a data scientist. Outside work it is pickleball, cooking, and a slow tour of the national parks.</p>
-        <div class="actions">
-          <a class="btn" href="https://calendly.com/bhavyabansalai/30min">Book a 30-minute call</a>
-          <a class="text-action" href="#writing">Read my writing</a>
-          <a class="text-action" href="Bhavya-Bansal-Resume.pdf" download="Bhavya-Bansal-Resume.pdf">Resume <span class="visually-hidden">(PDF, one page)</span></a>
-          <button class="text-action" id="copy-summary" type="button">Copy a summary to forward</button>
-        </div>
-        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-        <div class="copy-fallback" id="copy-fallback" hidden>
-          <label class="visually-hidden" for="summary-text">Summary to copy</label>
-          <textarea id="summary-text" readonly></textarea>
-        </div>
-      </div>
-      <figure class="photo">
-        <picture>
-          <source type="image/webp" srcset="assets/grand-canyon-480.webp 480w, assets/grand-canyon.webp 860w" sizes="(max-width: 720px) 24rem, 27rem">
-          <img src="assets/grand-canyon.jpg" srcset="assets/grand-canyon-480.jpg 480w, assets/grand-canyon.jpg 860w" sizes="(max-width: 720px) 24rem, 27rem" width="860" height="1039" fetchpriority="high" alt="Bhavya Bansal in sunglasses and a white T-shirt at a Grand Canyon overlook">
-        </picture>
-        <figcaption><span>Grand Canyon</span><span>Austin, Texas</span></figcaption>
-      </figure>
-    </div>
-
     <section class="band" aria-labelledby="glance-title">
       <h2 id="glance-title">At a glance</h2>
       <dl class="glance">
@@ -127,19 +121,6 @@
         <div><dt>Most recently</dt><dd>Senior PM, GenAI at Credible, 2023–2026</dd></div>
         <div><dt>Location</dt><dd>Austin, Texas. Open to remote, New York, or San Francisco</dd></div>
       </dl>
-    </section>
-
-    <section class="band" id="writing" aria-labelledby="writing-title">
-      <h2 id="writing-title">Writing</h2>
-      <div>
-        <ul class="rows">
-          <li><a href="https://medium.com/@bhavya4995bansal/the-1-hour-weekly-ritual-that-quietly-changed-my-life-96dbb1d0a929"><span class="t">The 1-Hour Weekly Ritual That Quietly Changed My Life</span><span class="d"><time datetime="2025-04-19">Apr 2025</time>, 4 min read</span></a></li>
-          <li><a href="https://medium.com/@bhavya4995bansal/ai-agents-3-0-deep-dive-into-openai-anthropic-and-google-966ea887ce05"><span class="t">AI Agents 3.0: Deep Dive into OpenAI, Anthropic, and Google</span><span class="d"><time datetime="2025-04-13">Apr 2025</time>, 5 min read</span></a></li>
-          <li><a href="https://medium.com/@bhavya4995bansal/ai-product-management-my-two-cents-65f4e05e905b"><span class="t">AI Product Management: My Two Cents</span><span class="d"><time datetime="2025-03-13">Mar 2025</time>, 3 min read</span></a></li>
-          <li><a href="https://medium.com/@bhavya4995bansal/how-i-planned-my-2025-using-chatgpt-and-jesse-itzlers-framework-e384ce487ab1"><span class="t">How I Planned My 2025 Using ChatGPT and Jesse Itzler's Framework</span><span class="d"><time datetime="2025-02-26">Feb 2025</time>, 4 min read</span></a></li>
-        </ul>
-        <a class="more-link" href="https://medium.com/@bhavya4995bansal">All writing on Medium</a>
-      </div>
     </section>
 
     <section class="band" id="work" aria-labelledby="work-title">
@@ -223,6 +204,19 @@
       </div>
     </section>
 
+    <section class="band" id="writing" aria-labelledby="writing-title">
+      <h2 id="writing-title">Writing</h2>
+      <div>
+        <ul class="rows">
+          <li><a href="https://medium.com/@bhavya4995bansal/the-1-hour-weekly-ritual-that-quietly-changed-my-life-96dbb1d0a929"><span class="t">The 1-Hour Weekly Ritual That Quietly Changed My Life</span><span class="d"><time datetime="2025-04-19">Apr 2025</time>, 4 min read</span></a></li>
+          <li><a href="https://medium.com/@bhavya4995bansal/ai-agents-3-0-deep-dive-into-openai-anthropic-and-google-966ea887ce05"><span class="t">AI Agents 3.0: Deep Dive into OpenAI, Anthropic, and Google</span><span class="d"><time datetime="2025-04-13">Apr 2025</time>, 5 min read</span></a></li>
+          <li><a href="https://medium.com/@bhavya4995bansal/ai-product-management-my-two-cents-65f4e05e905b"><span class="t">AI Product Management: My Two Cents</span><span class="d"><time datetime="2025-03-13">Mar 2025</time>, 3 min read</span></a></li>
+          <li><a href="https://medium.com/@bhavya4995bansal/how-i-planned-my-2025-using-chatgpt-and-jesse-itzlers-framework-e384ce487ab1"><span class="t">How I Planned My 2025 Using ChatGPT and Jesse Itzler's Framework</span><span class="d"><time datetime="2025-02-26">Feb 2025</time>, 4 min read</span></a></li>
+        </ul>
+        <a class="more-link" href="https://medium.com/@bhavya4995bansal">All writing on Medium</a>
+      </div>
+    </section>
+
     <section class="band" id="how-i-work" aria-labelledby="how-title">
       <h2 id="how-title">How I work</h2>
       <div>
@@ -239,7 +233,7 @@
               <button role="tab" id="tab-evals" aria-selected="false" aria-controls="panel-evals" tabindex="-1" type="button"><span class="t">Measure with evals</span><span class="s">sensor</span></button>
               <span class="arrow a4" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M6 11l6-6 6 6"/></svg></span>
             </div>
-            <p class="loop-note">The words in italics are the control-system name for each step.</p>
+            <p class="loop-note">The small labels are the control-system name for each step.</p>
           </div>
           <div>
             <div class="panel" role="tabpanel" id="panel-target" aria-labelledby="tab-target" tabindex="0" hidden>
@@ -278,24 +272,23 @@
         <a class="more-link" href="changelog.html">See every version</a>
       </div>
     </section>
-
-    <section class="band contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <div>
-        <p class="contact-title">Hiring for an AI product role?</p>
-        <p>A 30-minute call is the quickest way to see if I fit. You can also email me at <a href="mailto:bhavyabansalai@gmail.com">bhavyabansalai@gmail.com</a>.</p>
-        <div class="actions">
-          <a class="btn" href="https://calendly.com/bhavyabansalai/30min">Book a 30-minute call</a>
-          <a class="text-action" href="Bhavya-Bansal-Resume.pdf" download="Bhavya-Bansal-Resume.pdf">Download resume</a>
-        </div>
-        <ul class="links">
-          <li><a href="https://www.linkedin.com/in/bhavyabansalai/">LinkedIn</a></li>
-          <li><a href="https://github.com/Bhavya-Bansal-49">GitHub</a></li>
-          <li><a href="https://medium.com/@bhavya4995bansal">Medium</a></li>
-        </ul>
-      </div>
-    </section>
   </div>
+
+  <section class="field bookend" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Hiring for an AI product role?</h2>
+      <p>A 30-minute call is the quickest way to see if I fit. You can also email me at <a href="mailto:bhavyabansalai@gmail.com">bhavyabansalai@gmail.com</a>.</p>
+      <div class="actions">
+        <a class="btn-light" href="https://calendly.com/bhavyabansalai/30min">Book a 30-minute call</a>
+        <a class="btn-line" href="Bhavya-Bansal-Resume.pdf" download="Bhavya-Bansal-Resume.pdf">Download resume</a>
+      </div>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/bhavyabansalai/">LinkedIn</a></li>
+        <li><a href="https://github.com/Bhavya-Bansal-49">GitHub</a></li>
+        <li><a href="https://medium.com/@bhavya4995bansal">Medium</a></li>
+      </ul>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">

@@ -14,11 +14,10 @@
 <meta property="og:url" content="https://bhavya-bansal-49.github.io/about.html">
 <meta property="og:image" content="https://bhavya-bansal-49.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#2238E8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/gloock-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AboutPage","url":"https://bhavya-bansal-49.github.io/about.html","name":"About Bhavya Bansal","isPartOf":{"@id":"https://bhavya-bansal-49.github.io/#website"},"mainEntity":{"@id":"https://bhavya-bansal-49.github.io/#person"}}
@@ -27,26 +26,32 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
+<header class="field">
   <div class="wrap">
-    <a class="brand" href="./">Bhavya Bansal</a>
-    <nav class="nav" aria-label="Site">
-      <a href="./#work">Work</a>
-      <a href="./#writing">Writing</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="changelog.html">Changelog</a>
-    </nav>
-    <a class="header-cta" href="https://calendly.com/bhavyabansalai/30min">Book a call</a>
+    <div class="top">
+      <a class="brand" href="./">Bhavya Bansal</a>
+      <nav class="nav" aria-label="Site">
+        <a href="./#work">Work</a>
+        <a href="./#writing">Writing</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="changelog.html">Changelog</a>
+      </nav>
+      <a class="header-cta" href="https://calendly.com/bhavyabansalai/30min">Book a call</a>
+    </div>
+    <div class="page-hero">
+      <h1 class="page-title">About</h1>
+      <p class="lead">I studied control engineering, built optimization models as an analyst, moved into data science, and have been a product manager since 2019.</p>
+    </div>
   </div>
 </header>
 
 <main id="main">
   <div class="wrap">
-    <h1 class="page-title">About</h1>
-    <p class="lead">I studied control engineering, built optimization models as an analyst, moved into data science, and have been a product manager since 2019.</p>
 
-    <div class="about">
-      <figure class="photo">
+    <section class="band" aria-labelledby="story-title">
+      <h2 id="story-title">Story</h2>
+      <div class="about">
+      <figure class="about-photo">
         <picture>
           <source type="image/webp" srcset="assets/red-rock.webp">
           <img src="assets/red-rock.jpg" width="800" height="996" alt="Bhavya Bansal standing on red sandstone, arms crossed, in golden evening light">
@@ -65,7 +70,8 @@
           <li><span class="yr">2017</span><span>BE, Control Engineering, Netaji Subhas Institute of Technology</span></li>
         </ul>
       </div>
-    </div>
+      </div>
+    </section>
 
     <section class="band" aria-labelledby="kitchen-title">
       <h2 id="kitchen-title">From my kitchen</h2>
@@ -76,15 +82,15 @@
       </div>
     </section>
 
-    <section class="band contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <div>
-        <p class="contact-title">Want to talk?</p>
-        <p>A 30-minute call is the quickest way. You can also email me at <a href="mailto:bhavyabansalai@gmail.com">bhavyabansalai@gmail.com</a>.</p>
-        <div class="actions"><a class="btn" href="https://calendly.com/bhavyabansalai/30min">Book a 30-minute call</a></div>
-      </div>
-    </section>
   </div>
+
+  <section class="field bookend" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Want to talk?</h2>
+      <p>A 30-minute call is the quickest way. You can also email me at <a href="mailto:bhavyabansalai@gmail.com">bhavyabansalai@gmail.com</a>.</p>
+      <div class="actions"><a class="btn-light" href="https://calendly.com/bhavyabansalai/30min">Book a 30-minute call</a></div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">

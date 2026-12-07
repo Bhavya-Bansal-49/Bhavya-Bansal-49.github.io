@@ -1,0 +1,36 @@
+# Bhavya Bansal
+
+> Senior product manager in Austin, Texas, who builds AI for regulated consumer marketplaces: RAG support assistants, eval-gated agents, ranking, and fraud models. Available now for Senior or Staff PM roles on AI and ML products. Open to remote, New York, or San Francisco.
+
+Every result on this site matches his resume. Email: bhavyabansalai@gmail.com. Book a call: https://calendly.com/bhavyabansalai/30min
+
+## Pages
+
+- [Home](https://bhavya-bansal-49.github.io/): summary, selected work with measured results, and how he runs AI launches
+- [About](https://bhavya-bansal-49.github.io/about.html): background, education, and interests
+- [Changelog](https://bhavya-bansal-49.github.io/changelog.html): every version of this site and why it changed
+- [Resume (PDF)](https://bhavya-bansal-49.github.io/Bhavya-Bansal-Resume.pdf)
+
+## Selected work
+
+- Credible, Senior PM for GenAI, 2023 to 2026: RAG support assistant that took in-scope Tier-1 self-serve resolution from 40% to 100% across 14 intents (about 78% of Tier-1 volume, measured 90 days after rollout), worth about $1.2M a year.
+- Credible: next-best-action agent on GPT-4o and LangGraph, gated on a 500-scenario eval set, three weeks of shadow mode, a deterministic safety classifier, and per-recommendation audit logs. Weekly active users up about 30%, vertical MRR up about 180%.
+- Credible: Project PRISM, co-led. XGBoost offer ranker and a plain-language explanation layer, cleared with Legal across three regulatory regimes. Click-through up 11% against a 5% target; about $2M incremental revenue a quarter.
+- Express Scripts, 2021: NLP triage model routing about 1M requests a month; first-try routing accuracy from about 25% to 88%; resolution time from 3 days to half a day.
+- JustAnswer, 2022 to 2023: checkout rebuild that cut chargebacks about 70% and lifted conversion about 5%; GPT platform strategy worth about $2M a month in margin.
+- Udaan, 2019 to 2020: 0-to-1 returns and inventory SaaS with 500K+ business accounts and $10M in annual subscription revenue within 12 months.
+
+## Writing
+
+- [All writing on Medium](https://medium.com/@bhavya4995bansal)
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/bhavyabansalai/)
+- [GitHub](https://github.com/Bhavya-Bansal-49)
+
+## Education
+
+- MS, Business Analytics and Data Science, University of Connecticut, 2021
+- BE, Control Engineering, Netaji Subhas Institute of Technology, 2017
+- Perplexity AI Business Fellowship, 2025
